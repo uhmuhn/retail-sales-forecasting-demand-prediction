@@ -62,10 +62,22 @@ The tuned Random Forest achieved the following validation results:
 
 These results are from the project's validation split. The split was random, so performance may be optimistic for forecasting future time periods.
 
-### 6. Kaggle Predictions
+### 6. Kaggle Predictions and Competition Results
+
 - Prepared the competition test dataset.
-- Generated predictions for 28,512 observations.
+- Generated sales predictions for 28,512 observations.
 - Exported predictions into `submission.csv`.
+- Submitted the prediction file to the Kaggle Store Sales – Time Series Forecasting competition.
+
+**Kaggle Competition Result**
+
+| Metric | Result |
+|---|---:|
+| Kaggle Score (RMSLE) | 1.49553 |
+
+The Kaggle score is evaluated separately from the model's validation metrics. A lower RMSLE indicates better predictive performance.
+
+**Competition:** [Store Sales – Time Series Forecasting](https://www.kaggle.com/competitions/store-sales-time-series-forecasting)
 
 ### 7. Excel Dashboard
 Created an interactive Excel dashboard featuring:
